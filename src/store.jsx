@@ -224,6 +224,7 @@ function reducer(state, action) {
       return {
         ...state,
         teams: [...state.teams, hydrateTeam({ id: newId, name: newTeamName })],
+        activeTeams: [...state.activeTeams, newId],
       };
     }
     case 'REMOVE_TEAM': {
